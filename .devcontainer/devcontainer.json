@@ -1,0 +1,21 @@
+{
+  "name": "OpenClaw AI Bot",
+  "image": "mcr.microsoft.com/devcontainers/universal:latest",
+
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "22"
+    }
+  },
+
+  "postCreateCommand": "npm install -g openclaw@latest",
+
+  "forwardPorts": [18789],
+
+  "portsAttributes": {
+    "18789": {
+      "label": "OpenClaw Web UI",
+      "onAutoForward": "notify"
+    }
+  }
+}
